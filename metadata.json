@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Smart Editor",
+  "description": "An advanced image editing tool featuring AI-powered object selection, masking, and generation capabilities using the Gemini 3 Pro Image model.",
+  "requestFramePermissions": []
+}
